@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0d3f67;
+  --color-ink: #12325b;
+  --color-slate: #374c5e;
+  --color-muted: #718391;
+  --color-violet: #6b48ff;
+  --color-coral: #ff5669;
+  --color-cyan: #03c0f9;
+  --color-mint: #42b69f;
+  --color-mist: #f4f6fb;
+  --color-line: #e3e8f0;
+  --font-sans: "Open Sans", system-ui, sans-serif;
+}
+
+html { -webkit-font-smoothing: antialiased; }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+body { font-family: var(--font-sans); color: var(--color-ink); background: #fff; }
+
+.display { font-weight: 800; letter-spacing: -0.05em; line-height: 0.98; }
+.h2 { font-weight: 800; letter-spacing: -0.04em; line-height: 1.02; }
+.tabnum { font-variant-numeric: tabular-nums; }
+
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.marquee { animation: marquee 32s linear infinite; }
+.marquee:hover { animation-play-state: paused; }
+
+input[type=range].kr { -webkit-appearance: none; appearance: none; height: 6px; border-radius: 99px; background: linear-gradient(90deg, var(--color-violet) var(--p), var(--color-line) var(--p)); outline: none; }
+input[type=range].kr::-webkit-slider-thumb { -webkit-appearance: none; width: 26px; height: 26px; border-radius: 50%; background: #fff; border: 3px solid var(--color-violet); box-shadow: 0 4px 14px rgba(107,72,255,.35); cursor: grab; }
+input[type=range].kr::-moz-range-thumb { width: 22px; height: 22px; border-radius: 50%; background: #fff; border: 3px solid var(--color-violet); cursor: grab; }
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee { animation: none; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
