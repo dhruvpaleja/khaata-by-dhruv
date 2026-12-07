@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="43" height="48" viewBox="0 0 43 48">
-  <g id="Group_35" data-name="Group 35" transform="translate(-817 -273)">
-    <circle id="Ellipse_47" data-name="Ellipse 47" cx="13.5" cy="13.5" r="13.5" transform="translate(824 283)" fill="#12325b"/>
-    <path id="Path_1633" data-name="Path 1633" d="M6065.708-1194.505h-26.947a8.078,8.078,0,0,1-8.027,8.129v8.475a33.508,33.508,0,0,0,21.5,31.4,33.508,33.508,0,0,0,21.5-31.4v-8.475A8.078,8.078,0,0,1,6065.708-1194.505Zm-16.469,32.464-7.127-7.219,3.927-3.978,3.2,3.241,3-3.034,6.2-6.275,3.928,3.978Z" transform="translate(-5213.734 1467.505)" fill="#00d4b3"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="43" height="48" viewBox="0 0 43 48"><g id="Group_35" data-name="Group 35" transform="translate(-817 -273)"><circle id="Ellipse_47" cx="13.5" cy="13.5" r="13.5" fill="#12325b" data-name="Ellipse 47" transform="translate(824 283)"/><path id="Path_1633" fill="#00d4b3" d="M6065.708-1194.505h-26.947a8.078,8.078,0,0,1-8.027,8.129v8.475a33.508,33.508,0,0,0,21.5,31.4,33.508,33.508,0,0,0,21.5-31.4v-8.475A8.078,8.078,0,0,1,6065.708-1194.505Zm-16.469,32.464-7.127-7.219,3.927-3.978,3.2,3.241,3-3.034,6.2-6.275,3.928,3.978Z" data-name="Path 1633" transform="translate(-5213.734 1467.505)"/></g></svg>
